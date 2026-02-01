@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: auth-app-backend
+  profiles:
+    active: dev
+
+#configuration
+
+#database Configuration
+
+
+#Email configuration
+
+#jpa configuration
